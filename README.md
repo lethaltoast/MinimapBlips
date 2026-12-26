@@ -1,4 +1,4 @@
-# EnemyBlips — Tactical Minimap Blips for GTA VI
+# Minimap Blips — Tactical Minimap Blips for GTA VI
 
 Adds tactical live-tracking minimap blips to **GTA VI (VISE v1.0.1)**:
 - **Hostile Enemies (Red):** Anyone in combat with you, hostile, or actively shooting.
