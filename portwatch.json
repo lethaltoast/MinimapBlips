@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "lethaltoast.minimapblips",
+  "name": "Minimap Blips",
+  "version": "1.6.0",
+  "author": "lethaltoast",
+  "description": "Minimap Blips v1.6.0 for GTA VI 1.0.2.1 (VISE v1.2.0+ / ABI 1.11): 100% native zero-3D radar & Pause Map dots (Police flashing Red/Blue, Hostile Enemies, Armed Civilians, Story NPCs, Normal Pedestrians), native Pause Map 'Minimap Blips' filter group, preserved elevation chevrons, and native Pause -> VISE PLUGINS -> Minimap Blips customization (Cop Exact 0xA0ED772A, custom colors & dot sizing).",
+  "game": "gtavi",
+  "gameVersion": "1.0.2.1",
+  "category": "Gameplay & UI",
+  "repository": "https://github.com/lethaltoast/MinimapBlips",
+  "releaseAsset": "MinimapBlips-v1.6.0-PortWatch.zip",
+  "installTarget": "vodka-mods",
+  "files": [
+    "install-minimap-blips.ps1",
+    "uninstall-minimap-blips.ps1",
+    "minimap_blips.luau",
+    "payload/plugins/minimap-blips.asi",
+    "payload/scripts/minimap_blips.luau",
+    "payload/scripts/minimap_blips_icons/icon.png",
+    "branding/minimap-blips-icon.png",
+    "portwatch.json",
+    "README.md"
+  ],
+  "dependencies": [
+    {
+      "id": "vise",
+      "name": "VISE (VI Script Engine) v1.2.0+",
+      "version": ">= 1.2.0",
+      "required": true,
+      "notes": "Requires VISE v1.2.0+ (ABI 1.11) for GameUI.map.row Pause Map filter groups, GameUI.map.style/sprite zero-3D native radar dots, World.get_all_peds, and native Pause -> VISE PLUGINS settings."
+    }
+  ],
+  "optionalIntegrations": [
+    {
+      "id": "lethaltoast.vcos",
+      "name": "vcOS",
+      "notes": "Pairs with vcOS WAiNK Scanner & ZeroDay Contract targets."
+    },
+    {
+      "id": "lethaltoast.fruitbowl",
+      "name": "FruitBowl + iFruit Companion",
+      "notes": "Live category sync via Pause -> VISE PLUGINS -> FruitBowl & Companion -> HUD & Blips."
+    }
+  ],
+  "postInstall": {
+    "installerScript": "install-minimap-blips.ps1",
+    "description": "Installs plugins\\minimap-blips.asi, scripts\\minimap_blips.luau, and the Pause Map filter icon across your selected GTA VI runner(s), and removes legacy enemy_blips.luau."
+  }
+}

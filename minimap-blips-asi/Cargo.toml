@@ -1,0 +1,19 @@
+[package]
+name = "minimap_blips"
+version = "1.6.0"
+edition = "2021"
+
+[lib]
+name = "minimap_blips"
+crate-type = ["cdylib"]
+
+[dependencies]
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_System_LibraryLoader",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

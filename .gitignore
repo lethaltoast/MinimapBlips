@@ -1,0 +1,6 @@
+# Build caches & release zips
+minimap-blips-asi/target/
+*.pdb
+*.lib
+*.exp
+*.zip
