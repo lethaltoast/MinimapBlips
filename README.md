@@ -86,3 +86,5 @@ Subtle, smaller neutral dots (`Compact` default) for ambient pedestrians on foot
 | **Pause Map Legend** | Native nested **`Minimap Blips`** category filters |
 | **[vcOS](https://github.com/lethaltoast/vcOS)** | Pairs seamlessly with WAiNK Scanner & ZeroDay Contract targets |
 | **[FruitBowl](https://github.com/lethaltoast/FruitBowl)** | Control categories via Pause → **FruitBowl & Companion** |
+
+<!-- portwatch-verify-1xjuaxyjxvzs -->
