@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/lethaltoast/MinimapBlips/main/docs/media/police-blips.gif" width="100%" alt="Minimap Blips Banner" />
+</p>
+
+<p align="center">
   <img src="branding/minimap-blips-icon.png" width="128" alt="Minimap Blips Icon" />
 </p>
 
