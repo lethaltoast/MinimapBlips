@@ -16,27 +16,42 @@
 - **Native Pause Map Filter Group (`GameUI.map.row`):** Filter each category directly inside GTA VI's Pause Map legend.
 - **Smooth Tracking & Preserved Elevation Arrows:** Every-frame `SET_BLIP_COORDS` tracking with gentle fade-in/fade-out and native minimap up/down height chevrons preserved.
 
-### Live Footage Showcase
-
-| Police Flashing & Search Cones | Hostile Combat Threats |
-| :---: | :---: |
-| ![Police Cones & Dots](docs/media/minimap-blips-police-cone.gif) | ![Hostile Night Combat](docs/media/minimap-blips-hostile-night.gif) |
-
-| Armed Civilians (`F6` Quick-Toggle) | Normal Pedestrians (Clean Minimap Only) |
-| :---: | :---: |
-| ![Armed Civilians](docs/media/minimap-blips-armed-peds.gif) | ![Normal Pedestrians](docs/media/minimap-blips-neutral-peds.gif) |
-
 ---
 
-## Features
+## Features Showcase
 
-- **5 Live Blip Categories:**
-  - **Hostile Enemies (Crimson Red):** NPCs in combat with you, hostile toward you, or actively shooting.
-  - **Police & Patrols (Flashing Cobalt Blue / Crimson Red):** Law enforcement patrols (automatically excludes EMS, paramedics, and firefighters).
-  - **Armed Civilians (Amber Gold):** Pedestrians carrying firearms (`WEAPON::IS_PED_ARMED`). Quick-toggle anytime with **`F6`**.
-  - **Story NPCs (Neon Pink):** Highlights main story characters.
-  - **Normal Pedestrians (Pure White):** Subtle, smaller neutral dots (`Compact` default) for ambient pedestrians on foot.
-- **Full Native Customization (`Pause → VISE PLUGINS → Minimap Blips`):** Customize category visibility, dot color presets, **Enemy/Cop/Armed** & **Normal Ped** radii, and whether minimap elevation chevrons show.
+### Police & Patrols (Flashing Cobalt Blue / Crimson Red)
+Tracks law enforcement patrols with alternating flashing police colors while automatically excluding EMS, paramedics, and firefighters.
+
+<p align="center">
+  <img src="docs/media/minimap-blips-police-cone.gif" width="100%" alt="Police Flashing Blips & Search Cones" />
+</p>
+
+### Hostile Enemies (Crimson Red)
+Highlights NPCs in active combat with you, hostile toward you, or firing weapons — zero 3D markers in the game world.
+
+<p align="center">
+  <img src="docs/media/minimap-blips-hostile-night.gif" width="100%" alt="Hostile Night Combat Minimap Blips" />
+</p>
+
+### Armed Civilians (Amber Gold — `F6` Quick-Toggle)
+Spots civilians carrying concealed or drawn firearms (`WEAPON::IS_PED_ARMED`). Press **`F6`** anytime to quick-toggle.
+
+<p align="center">
+  <img src="docs/media/minimap-blips-armed-peds.gif" width="100%" alt="Armed Civilians Minimap Blips" />
+</p>
+
+### Normal Pedestrians (Pure White)
+Subtle, smaller neutral dots (`Compact` default) for ambient pedestrians on foot, hiding cleanly whenever the minimap hides.
+
+<p align="center">
+  <img src="docs/media/minimap-blips-neutral-peds.gif" width="100%" alt="Normal Pedestrians Minimap Blips" />
+</p>
+
+### Additional Features
+- **Story NPCs (Neon Pink):** Highlights main story characters across the city.
+- **Full Native Customization (`Pause → VISE PLUGINS → Minimap Blips`):** Customize category visibility, dot color presets, **Enemy/Cop/Armed** & **Normal Ped** radii, native parent style, and elevation chevrons.
+- **Native Pause Map Filter Group:** Registers a nested **`Minimap Blips`** category group right inside GTA VI's Pause Map legend.
 - **Mission & Contract Safe:** Automatically skips NPCs that already carry a native story, law, or **vcOS ZeroDay Contract** blip.
 
 ---
