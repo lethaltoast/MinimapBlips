@@ -4,11 +4,11 @@
 
 # Minimap Blips - Restore Blips to GTA 6 Minimap
 
+**Minimap Blips v1.6.0** renders crisp, real-time category dots onto **GTA VI**'s radar and Pause Map with **zero 3D in-world markers** — powered natively by **VISE v1.2.0+ (ABI 1.11)** (`GameUI.map.style`, `GameUI.map.sprite`, and `GameUI.map.row`) and configured right inside **Pause → VISE PLUGINS → Minimap Blips**.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/lethaltoast/MinimapBlips/main/docs/media/police-blips.gif" width="100%" alt="Minimap Blips Banner" />
 </p>
-
-**Minimap Blips v1.6.0** renders crisp, real-time category dots onto **GTA VI**'s radar and Pause Map with **zero 3D in-world markers** — powered natively by **VISE v1.2.0+ (ABI 1.11)** (`GameUI.map.style`, `GameUI.map.sprite`, and `GameUI.map.row`) and configured right inside **Pause → VISE PLUGINS → Minimap Blips**.
 
 ---
 
