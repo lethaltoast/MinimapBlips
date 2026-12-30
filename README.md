@@ -28,12 +28,18 @@
 Tracks law enforcement patrols with alternating flashing police colors while automatically excluding EMS, paramedics, and firefighters.
 
 <p align="center">
+  <img src="docs/media/minimap-blips-police-cone-zoom.gif" width="568" alt="Police Minimap Zoomed" />
+</p>
+<p align="center">
   <img src="docs/media/minimap-blips-police-cone.gif" width="100%" alt="Police Flashing Blips & Search Cones" />
 </p>
 
 ### Hostile Enemies (Crimson Red)
 Highlights NPCs in active combat with you, hostile toward you, or firing weapons — zero 3D markers in the game world.
 
+<p align="center">
+  <img src="docs/media/minimap-blips-hostile-night-zoom.gif" width="568" alt="Hostile Minimap Zoomed" />
+</p>
 <p align="center">
   <img src="docs/media/minimap-blips-hostile-night.gif" width="100%" alt="Hostile Night Combat Minimap Blips" />
 </p>
@@ -42,12 +48,18 @@ Highlights NPCs in active combat with you, hostile toward you, or firing weapons
 Spots civilians carrying concealed or drawn firearms (`WEAPON::IS_PED_ARMED`). Press **`F6`** anytime to quick-toggle.
 
 <p align="center">
+  <img src="docs/media/minimap-blips-armed-peds-zoom.gif" width="568" alt="Armed Civilians Minimap Zoomed" />
+</p>
+<p align="center">
   <img src="docs/media/minimap-blips-armed-peds.gif" width="100%" alt="Armed Civilians Minimap Blips" />
 </p>
 
 ### Normal Pedestrians (Pure White)
 Subtle, smaller neutral dots (`Compact` default) for ambient pedestrians on foot, hiding cleanly whenever the minimap hides.
 
+<p align="center">
+  <img src="docs/media/minimap-blips-neutral-peds-zoom.gif" width="568" alt="Normal Pedestrians Minimap Zoomed" />
+</p>
 <p align="center">
   <img src="docs/media/minimap-blips-neutral-peds.gif" width="100%" alt="Normal Pedestrians Minimap Blips" />
 </p>
